@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Restaurant website</title>
+    <style>
+        .website-container{
+            width: 100%;
+            background-color: gainsboro;
+            margin: 0px;
+        }
+        .major-section{
+            background-color: rgb(252, 253, 251);
+            width: 91%;
+            margin-left: 45px;
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;  
+        }
+        .nav-explore{
+            background-color: white;
+            height: 50px;
+            width: 100%;
+        }
+        .navigation{
+            display: flex;
+        }
+        .sushi{
+            font-size: 14px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 90px;
+            font-weight: bold;
+        }
+        .menu{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 260px;
+            font-size: 12px;
+            padding-top: 5px;
+        }
+        .philosophy{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding-left: 30px;
+            padding-top: 5px;
+        }
+        .experience{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding-left: 30px;
+            padding-top: 5px;
+        }
+        .chef{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding-left: 30px;
+            padding-top: 5px;
+        }
+        .visit{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding-left: 30px;
+            padding-top: 5px;
+        }
+        .reserve{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding-top: 5px;
+            padding-left: 280px;
+        }
+        .hero-section{
+            background-color: rgb(252, 253, 251);
+            height: 450px;
+            width: 100%; 
+        }
+        .hero-div{
+            width: 100%;
+            height: 400px;
+            background-color: rgb(252, 253, 251);
+            display: flex;
+            flex-direction: row;
+        }
+        .hero-left{
+            height: 400px;
+            width: 50%;
+            background-color: rgb(252, 253, 251);
+        }
+        .hero-right{
+            height: 350px;
+            width: 35%;
+            background-color: rgb(252, 253, 251);
+            margin-left: 100px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+        .hero-img{
+            height: 350px;
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .sshi-hero{
+            padding-left: 84px;
+            font-size: 44px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-top: 30px;
+            font-weight: 120px;
+        }
+        
+        .intro{
+            padding-left: 84px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: gray;
+            padding-bottom: px;
+        }
+        .explore{
+            margin-left: 84px;
+            margin-top: 18px;
+            border-radius: 20px;
+            height: 43px;
+            width: 22%;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            border: none;
+            background-color: rgb(159, 179, 121);
+        }
+        .res-table{
+            border-radius: 20px;
+            margin-left: 10px;
+            height: 46px;
+            width: 22%;
+            font-family: Arial, Helvetica, sans-serif;
+            border-style: solid;
+            border-color: whitesmoke;
+            background-color: white;
+        }
+
+
+        .section-two{
+            height: 875px;
+            width: 99%;
+            background-color: whitesmoke;
+            margin-left: 5px;
+        } 
+        .seasel{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            margin-bottom: 8px;  
+            display: flex;
+            justify-content: center; 
+        }
+        .curate{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            color: gray;
+            display: flex;
+            justify-content: center;
+        }
+        .pr-div{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: 700px;
+            background-color: whitesmoke;
+        }
+        .pr-div1{
+            background-color: whitesmoke;
+            height: 290px;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            margin-top: 50px;
+        }
+        .prices{
+            background-color: white;
+            height: 290px;
+            width: 21%;
+            margin-left: 195px;
+            border-radius: 10px;
+        }
+        .fp-img{
+            height: 155px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .nigiri{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-left: 20px;
+        }
+        .hpdc{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+        .yen{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+        }
+
+        .second-prices{
+            background-color: white;
+            height: 290px;
+            width: 21%;
+            margin-left: 25px;
+            border-radius: 10px;
+        }
+        .snd-img{
+            height: 155px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .sashimi{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-left: 20px;
+        }
+        .psf{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+        .yen-2{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+        }
+
+        .third-prices{
+            background-color: white;
+            height: 290px;
+            width: 21%;
+            margin-left: 25px;
+            border-radius: 10px;
+        }
+        .thr-img{
+            height: 155px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .seaoma{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-left: 20px;
+        }
+        .cej{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+        .yen-3{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+        }
+
+
+        .pr-div2{
+            background-color: whitesmoke;
+            height: 290px;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            margin-top: 22px;
+        }
+
+        .fourth-prices{
+            background-color: white;
+            height: 290px;
+            width: 21%;
+            margin-left: 195px;
+            border-radius: 10px;
+        }
+        .fth-img{
+            height: 155px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .vegan{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-left: 20px;
+        }
+        .pbr{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+        .yen-4{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+        }
+
+        .fifth-prices{
+            background-color: white;
+            height: 290px;
+            width: 21%;
+            margin-left: 25px;
+            border-radius: 10px;
+        }
+        .fifth-img{
+            height: 155px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .sig{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-left: 20px;
+        }
+        .modi{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+        .yen-5{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+        }
+
+        .sixth-prices{
+            background-color: white;
+            height: 290px;
+            width: 21%;
+            margin-left: 25px;
+            border-radius: 10px;
+        }
+        .sxth-img{
+            height: 155px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .tuto{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding-left: 20px;
+        }
+        .bpc{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+        .yen-6{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 20px;
+        }
+
+
+
+        .section-three{
+            background-color: rgb(252, 253, 251);
+            height: 545px;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+        }
+        .sct-thr{
+            background-color: rgb(252, 253, 251);
+            height: 420px;
+            width: 30%;
+            margin-left: 80px;
+            margin-top: 60px;
+        }
+        .sthr-img{
+            height: 420px;
+            width: 100%;
+            border-radius: 20px;
+        }
+        .sct-thr-type{
+            background-color: rgb(252, 253, 251);
+            height: 420px;
+            width: 40%;
+            margin-left: 80px;
+            margin-top: 60px;
+        }
+        .phil-butt{
+            margin-top: 20px;
+            height: 35px;
+            width: 20%;
+            border-radius: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(97, 97, 80);
+            background-color: rgb(252, 253, 251);
+            border: 1px solid rgb(180, 179, 179);
+        }
+        .precson{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 120px;
+            font-size: 30px;
+        }
+        .sctthr-type{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            font-size: 15px;
+        }
+        .sctthr-type2{
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(82, 81, 81);
+        }
+        .sctthr-type3{
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(54, 53, 53);
+        }
+
+
+        .section-four{
+            background-color: whitesmoke;
+            width: 99%;
+            margin-left: 5px;
+            height: 300px;
+        }
+        .sct-four{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 35px;
+            display: flex;
+            justify-content: center;
+        }
+        .sctfour-imgs{
+            background-color: whitesmoke;
+            height: 300px;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+        }
+        .sctfour-img1{
+            width: 19%;
+            height: 220px;
+            background-color: white;
+            margin-top: 5px;
+            margin-left: 100px;
+            border-radius: 10px;
+        }
+        .sctfour-img{
+            background-color: aliceblue;
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+        }
+        .img4-1{
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .sctfour-type{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        .sctfour-img2{
+            width: 19%;
+            height: 220px;
+            background-color: white;
+            margin-top: 5px;
+            margin-left: 30px;
+            border-radius: 10px;
+        }
+        .sctfour-img22{
+            background-color: aliceblue;
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+        }
+        .img4-2{
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .sctfour-type2{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        .sctfour-img3{
+            width: 19%;
+            height: 220px;
+            background-color: white;
+            margin-top: 5px;
+            margin-left: 30px;
+            border-radius: 10px;
+        }
+        .sctfour-img33{
+            background-color: aliceblue;
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+        }
+        .img4-3{
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .sctfour-type3{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        .sctfour-img4{
+            width: 19%;
+            height: 220px;
+            background-color: white;
+            margin-top: 5px;
+            margin-left: 30px;
+            border-radius: 10px;
+        }
+        .sctfour-img44{
+            background-color: aliceblue;
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+        }
+        .img4-4{
+            width: 100%;
+            height: 160px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .sctfour-type4{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+
+        .section-5{
+            height: 545px;
+            width: 100%;
+            background-color: rgb(252, 253, 251);
+            margin-top: 120px;
+            display: flex;
+            flex-direction: row;
+        }
+        .sctfive{
+            height: 545px;
+            width: 50%;
+            background-color: rgb(252, 253, 251);
+        }
+        .sctfive-type1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 35px;
+            margin-left: 80px; 
+            margin-top: 60px;
+        }
+        .sctfive-type2{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .sctfive-type3{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            margin-left: 80px;
+            font-size: 16px;
+        }
+        .sctfive-type4{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .sctfive-type5{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            font-size: 16px;
+        }
+        .sctfive-type6{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .sctfive-type7{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            font-size: 16px;
+        }
+        .sctfive-type8{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .sctfive-type9{
+            margin-left: 80px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            font-size: 16px;
+        }
+
+        .sctfive-2{
+            width: 520px;
+            height: 80%;
+            background-color: brown;
+            margin-top: 65px;
+            margin-left: 20px;
+            border-radius: 18px;
+        }
+        .sctfive-img{
+            width: 520px;
+            height: 100%;
+            border-radius: 18px;
+        }
+
+
+        .section-6{
+            background-color: ghostwhite;
+            height: 420px;
+            width: 99%;
+            margin-left: 5px;
+        }
+        .gen-sect6{
+            background-color: ghostwhite;
+            height: 300px;
+            width: 99%;
+            margin-left: 5px;
+            display: flex;
+            flex-direction: row;
+        }
+        .sect-6{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 35px;
+            display: flex;
+            justify-content: center;
+        }
+        .sect6-type{
+            background-color: white;
+            height: 230px;
+            width: 20%;
+            margin-left: 170px;
+            border-radius: 10px;
+        }
+        .sect6-comm{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 5px;
+            font-size: 20px;
+            padding-top: 30px;
+        }
+        .sect6-comm1{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 10px;
+        }
+        .sect6-comm2{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 10px;
+            color: grey;
+        }
+
+
+        .sect6-type1{
+            background-color: white;
+            height: 230px;
+            width: 20%;
+            margin-left: 70px;
+            border-radius: 10px;
+        }
+         .sect6-comm11{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 5px;
+            font-size: 20px;
+            padding-top: 30px;
+        }
+        .sect6-comm12{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 10px;
+        }
+        .sect6-comm13{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 10px;
+            color: grey;
+        }
+
+        .sect6-type2{
+            background-color: white;
+            height: 230px;
+            width: 20%;
+            margin-left: 70px;
+            border-radius: 10px;
+        }
+        .sect6-comm21{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 5px;
+            font-size: 20px;
+            padding-top: 30px;
+        }
+        .sect6-comm22{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 10px;
+        }
+        .sect6-comm23{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 10px;
+            color: grey;
+        }
+
+
+
+        .section-7{
+            background-color: rgb(252, 253, 251);
+            width: 91%;
+            height: 700px;
+            margin-left: 45px;
+          }
+        .sect7-head{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            font-size: 30px;
+            padding-top: 80px;
+            margin-bottom: 10px;
+            margin-top: 0px;
+        }
+        .sect7-subhead{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            color: grey;
+            font-size: 10px;
+        }
+        .sect7-res{
+            background-color: white;
+            height: 450px;
+            width: 40%;
+            margin-left: 370px;
+            border-radius: 10px;
+            margin-top: 35px;
+        }
+        .d-t7{
+            background-color: white;
+            height: 70px;
+            width: 85%;
+            display: flex;
+            flex-direction: row;
+            margin-left: 30px
+        }
+        .d-t77{
+            background-color: white;
+            width: 40%;
+            height: 70px;
+            display: flex;
+            flex-direction: column;
+        }
+        .date{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            margin-bottom: 2px;
+            color: rgb(192, 190, 190);
+        }
+        .date-ph{
+            width: 115%;
+            height: 50px;
+            border-radius: 10px;
+            border: 1px solid rgb(192, 190, 190);
+            background-color: rgb(192, 190, 190);
+        }
+        .t-i7{
+            background-color: white;
+            width: 40%;
+            height: 70px;
+            display: flex;
+            flex-direction: column;
+            margin-left: 52px;
+        }
+        .time{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            margin-bottom: 2px;
+            color: rgb(192, 190, 190);
+        }
+        .time-ph{
+            width: 115%;
+            height: 50px;
+            border-radius: 10px;
+            border: 1px solid rgb(192, 190, 190);
+            background-color: rgb(192, 190, 190);
+        }
+        .nog{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-top: 40px;
+            padding-left: 30px;
+            margin-bottom: 2px;
+            font-size: 11px;
+            color: rgb(192, 190, 190);
+        }
+        .nog-ph{
+            width: 85%;
+            height: 40px;
+            margin-left: 30px;
+            border-radius: 10px;
+            border: 1px solid rgb(192, 190, 190);
+            background-color: rgb(192, 190, 190);
+        }
+        .cont-em{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-top: 40px;
+            padding-left: 30px;
+            margin-bottom: 2px;
+            font-size: 11px;
+            color: rgb(192, 190, 190);
+        }
+        .contem-ph{
+            width: 85%;
+            height: 40px;
+            margin-left: 30px;
+            border-radius: 10px;
+            border: 1px solid rgb(192, 190, 190);
+            background-color: rgb(192, 190, 190);
+        }
+        .conf-res{
+            height: 50px;
+            width: 85%;
+            background-color: rgb(159, 179, 121);
+            margin-top: 20px;
+            margin-left: 30px;
+            border-radius: 20px;
+            border: 1px solid rgb(159, 179, 121);
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+        .limit{
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left: 170px;
+            color: grey;
+            font-size: 10px;
+            margin-top: 20px;
+        }
+
+
+        .section-8{
+            width: 90%;
+            height: 780px;
+            background-color: rgb(255, 253, 253);
+            margin-left: 52px;
+            display: flex;
+            flex-direction: row;
+        }
+        .sctn-8{
+            height: 700px;
+            width: 40%;
+            background-color: rgb(255, 253, 253);
+        }
+        .visit-us{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 70px;
+            padding-top: 90px;
+            padding-left: 130px;
+        }
+        .address{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 130px;
+        }
+        .address-des{
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+            padding-left: 130px;
+            font-size: 15px;
+        }
+        .hours{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 130px;
+        }
+        .hourss{
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+            padding-left: 130px;
+            font-size: 15px;
+        }
+        .contact{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            padding-left: 130px;
+        }
+        .phone{
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+            padding-left: 130px;
+            font-size: 15px;
+        }
+        .location{
+            background-color: whitesmoke;
+            height: 500px;
+            width: 40%;
+            margin-top: 170px;
+            margin-left: 130px;
+
+        }
+        .loc-img{
+            height: 500px;
+            width: 100%;
+            border-radius: 10px;
+        }
+
+
+        .section-9{
+            background-color: whitesmoke;
+            height: 800px;
+            width: 91%;
+            margin-left: 45px;
+        }
+        .sct9-head{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            display: flex;
+            justify-content: center;
+            padding-top: 20px;
+            margin-bottom: 10px;
+            margin-top: 0px;
+            padding-top: 90px;
+        }
+        .sct9-subhead{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            display: flex;
+            justify-content: center;
+            color: grey;
+        }
+        .views{
+            background-color: whitesmoke;
+            width: 100%;
+            height: 250px;
+            margin-top: 60px;
+            display: flex;
+            flex-direction: row;
+        }
+        .views-1{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 100px;
+            border-radius: 10px;
+        }
+        .views1-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .views-2{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .views2-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .views-3{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .views3-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .views-4{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .views4-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .viewss{
+            background-color: whitesmoke;
+            width: 100%;
+            height: 250px;
+            margin-top: 10px;
+            display: flex;
+            flex-direction: row;
+        }
+        .views-5{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 100px;
+            border-radius: 10px;
+        }
+        .views5-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .views-6{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .views6-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .views-7{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .views7-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .views-8{
+            background-color: darkred;
+            width: 20%;
+            height: 250px;
+            margin-left: 10px;
+            border-radius: 10px;
+        }
+        .views8-img{
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+
+        .footer{
+            background-color: rgb(252, 253, 251);
+            width: 92%;
+            margin-left: 39px;
+            height: 290px;
+        }
+        .foot{
+            display: flex;
+            justify-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            margin-top: 0px;
+            padding-top: 70px;
+            margin-bottom: 10px;
+        }
+        .mprc{
+            background-color: rgb(252, 253, 251);
+            display: flex;
+            flex-direction: row;
+        }
+        .mn{
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left: 420px;
+            color: grey;
+            font-size: 15px;
+        }
+        .plshy{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 47px;
+            color: grey;
+            font-size: 15px
+        }
+        .resev{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 47px;
+            color: grey;
+            font-size: 15px;
+        }
+        .con{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 47px;
+            color: grey;
+            font-size: 15px;
+        }
+        .hr{
+            border-top: 1px solid grey;
+            margin-top: 15px;
+            width: 73%;
+        }
+
+        .trdmrk{
+            background-color: rgb(252, 253, 251);
+            height: 100px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .smpl{
+            color: grey;
+            margin-top: px;
+            margin-bottom: 10px;
+        }
+        .copy{
+            font-family: Arial, Helvetica, sans-serif;
+            color: grey;
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="website-container">
+        <section class="major-section">
+            <section class="nav-explore">
+            <navbar class="navigation">
+            <h4 class="sushi">SHINSEI SUSHI</h4>
+            <p class=" menu"> Menu</p>
+            <p class="philosophy"> Philosophy</p>
+            <p class="experience">Experience</p>
+            <p class="chef">Chef</p>
+            <p class="visit">Visit</p>
+            <p class="reserve">Reserve</p>
+            
+            </navbar>
+            </section>
+            <section class="hero-section">
+                <div class="hero-div">
+                <div class="hero-left">
+                <p class="sshi-hero"> Sushi in its<br>  purest form.</p>
+                <p class="intro"> A modern sushi gallery experience inspired by<br> precision, balance, and natural simplicity.</p>
+                <button class="explore"> Explore Menu</button>
+                <button class="res-table">Reserve Table</button>
+                </div>
+                <div class="hero-right">
+                    <img src="image copy.png" class="hero-img"/>
+                </div>
+                </div>
+            </section>
+            
+            <section class="section-two">
+                <h6 class="seasel"> Seasonal Selection</h6>
+                <p class="curate"> Curated by our master chef</p>
+                <div class="pr-div">
+                    <div class="pr-div1">
+                        <div class="prices">
+                        <img src="image.png" class="fp-img"/>
+                        <p class="nigiri"> Nigiri Selection</p>
+                        <p class="hpdc"> Hand-pressed daily catches</p>
+                        <p class="yen"> &yen;3,800</p>
+                        </div>
+                        <div class="second-prices">
+                        <img src="image copy 3.png" class="snd-img"/>
+                        <p class="sashimi"> Sashimi Cuts</p>
+                        <p class="psf">Premium seasonal fish</p>
+                        <p class="yen-2">&yen;4,200</p>
+                        </div>
+                        <div class="third-prices">
+                        <img src="image copy 5.png" class="thr-img"/>
+                        <p class="seaoma">Seasonal Omakase</p>
+                        <p class="cej">Chef's exclusive journey</p>
+                        <p class="yen-3">&yen;12,000</p>
+                        </div>
+                    </div>
+                    <div class="pr-div2">
+                        <div class="fourth-prices">
+                        <img src="image copy 2.png" class="fth-img"/>
+                        <p class="vegan"> Vegan selection</p>
+                        <p class="pbr"> Plant-based artistry</p>
+                        <p class="yen-4">&yen;3,200</p>
+                        </div>
+                        <div class="fifth-prices">
+                        <img src="image copy 4.png" class="fifth-img"/>
+                        <p class="sig">Signature Rolls</p>
+                        <p class="modi">Modern Interpretations</p>
+                        <p class="yen-5">&yen;2,800</p>
+                        </div>
+                        <div class="sixth-prices">
+                        <img src="image copy 6.png" class="sxth-img"/>
+                        <p class="tuto">Tuna Toro</p>
+                        <p class="bpc">Bluefin premium cuts</p>
+                        <p class="yen-6">&yen;5,500</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section-three">
+              <div class="sct-thr">
+                <img src="image copy 7.png" class="sthr-img"/>
+              </div>
+              <div class="sct-thr-type">
+                 <button class="phil-butt"> Philosophy</button>
+                 <p class="precson"> Precision is our <br> language</p>
+                 <p class="sctthr-type"> At SHINSEI, we believe that the essence of exceptional sushi lies in restraint. Each piece is a meditation on simplicity—where the purity of the ingredient speaks louder than any embellishment.</p>
+                 <p class="sctthr-type2">Our philosophy draws from centuries of japanese craftsmanship, honoring traditions while embracing modern precision. We source seasonally, intervene minimally, and present each creation with quiet reverence.</p>
+                 <p class="sctthr-type3">This isn't just dining. It is an intimate conversation between chef, ingredient, and guest—a moment of shared appreciation for nature's balance</p>
+              </div>
+            </section>
+            <section class="section-four">
+                  <p class="sct-four">Featured Creations</p>
+                  <div class="sctfour-imgs">
+                    <div class="sctfour-img1">
+                       <div class="sctfour-img">
+                        <img src="image.png" class="img4-1"/>
+                        <p class="sctfour-type"> Tuna Nigiri</p>
+                       </div>
+                    </div>
+                    <div class="sctfour-img2">
+                       <div class="sctfour-img22">
+                        <img src="image copy 3.png" class="img4-2"/>
+                        <p class="sctfour-type2"> Salmon Aburi </p>
+                       </div>
+                    </div>
+                    <div class="sctfour-img3">
+                       <div class="sctfour-img33">
+                        <img src="image copy 4.png" class="img4-3"/>
+                        <p class="sctfour-type3"> Scallop Sashimi </p>
+                       </div>
+                    </div>
+                    <div class="sctfour-img4">
+                       <div class="sctfour-img44">
+                        <img src="image copy 2.png" class="img4-4"/>
+                        <p class="sctfour-type4"> Omakase Set </p>
+                       </div>
+                    </div>
+                  </div>
+            </section>
+            <section class="section-5">
+                 <div class="sctfive">
+                  <p class="sctfive-type1"> An intimate <br>dining experience. </p>
+                  <p class="sctfive-type2">Omakase Journey</p>
+                  <p class="sctfive-type3"> Surrender to the chef's vision as each course unfolds, revealing the season's finest offerings in perfect sequence.</p>
+                  <p class="sctfive-type4">Calm environment</p>
+                  <p class="sctfive-type5">Our space is designed for contemplation—soft natural light, minimal distractions, and an atmosphere of quiet luxury</p>
+                  <p class="sctfive-type6"> Chef Interaction</p>
+                  <p class="sctfive-type7">Engage directly with our master chef, learning the story behind each ingredient and preparation technique.</p>
+                  <p class="sctfive-type8">Seasonal Menus</p>
+                  <p class="sctfive-type9">Our menus evolves with nature rhythm, ensuring peak freshness and flavor in every bite.</p>
+                 </div>
+                 <div class="sctfive-2">
+                   <img src="image copy 8.png" class="sctfive-img"/>
+                 </div>
+            </section>
+            <section class="section-6"> 
+              <p class="sect-6">Guest experiences</p>
+              <div class="gen-sect6">
+              <div class="sect6-type">
+                <p class="sect6-comm">"An unforgettable journey through japanese culinary art. Every detail was perfection."</p>
+                <p class="sect6-comm1"> Sarah Chen</p>
+                <p class="sect6-comm2"> Food critic</p>
+              </div>
+              <div class="sect6-type1">
+                <p class="sect6-comm11">"The freshness of the fish and the precision of the cuts speak true mastery."</p>
+                <p class="sect6-comm12">Micheal Torres</p>
+                <p class="sect6-comm13">Michelin Inspector</p>
+              </div>
+              <div class="sect6-type2">
+                <p class="sect6-comm21">"Service that anticipates your needs before you know them. A meditative experience."</p>
+                <p class="sect6-comm22">Yuki Tanaka</p>
+                <p class="sect6-comm23">Guest</p>
+              </div>
+              </div>
+              </div>
+            </section>
+            <section class="section-7">
+                <p class="sect7-head"> Reserve Your Table</p>
+                <p class="sect7-subhead"> Limited seats available daily</p>
+                <div class="sect7-res">
+                 <div class="d-t7">
+                  <div class="d-t77">
+                  <p class="date">Date</p>
+                  <input type="" placeholder="" class="date-ph"/>
+                  </div>
+                  <div class="t-i7">
+                  <p class="time">Time</p>
+                  <input type="" placeholder="" class="time-ph"/>
+                  </div>
+                 </div>
+                 <p class="nog">Number of guests</p>
+                 <input type="" placeholder="" class="nog-ph"/>
+                 <p class="cont-em">Contact email</p>
+                 <input type="" placeholder="your@email.com" class="contem-ph"/>
+                 <button class="conf-res">
+                   Confirm Reservation
+                 </button>
+                 <p class="limit">Limited to 20 seats per evening</p>
+                </div>
+            </section>
+            <section class="section-8">
+                 <div class="sctn-8">
+                 <p class="visit-us"> Visit us</p>
+                 <p class="address"> Address</p>
+                 <p class="address-des">3-12-5 Azabu-Juban <br> Minato-ku, Tokyo 106-0045 <br>Japan</p>
+                 <p class="hours">Hours</p>
+                 <p class="hourss">Tuesday-Saturday: 18:00 - 22:00 <br> Sunday: 17:00 - 21:00 <br>Monday: Closed</p>
+                 <p class="contact">Contact</p>
+                 <p class="phone">Phone: +81 3-1234-5678 <br>Email: reserve@shinseisushi.jp</p>
+                 </div>
+                 <div class="location">
+                    <img src="image copy 9.png" class="loc-img"/>
+                 </div>
+            </section>
+            <section class="section-9">
+                <p class="sct9-head">Moments at SHINSEI</p>
+                <p class="sct9-subhead">@shinseisushi</p>
+                <div class="views">
+                  <div class="views-1">
+                    <img src="image copy 2.png" class="views1-img"/>
+                  </div>
+                  <div class="views-2">
+                    <img src="image copy 3.png" class="views2-img"/>
+                  </div>
+                  <div class="views-3">
+                    <img src="image copy 4.png" class="views3-img"/>
+                  </div>
+                  <div class="views-4">
+                    <img src="image copy 5.png" class="views4-img"/>
+                  </div>
+                </div>
+                <div class="viewss">
+                   <div class="views-5">
+                    <img src="image copy 6.png" class="views5-img"/>
+                   </div>
+                   <div class="views-6">
+                    <img src="image copy 10.png" class="views6-img"/>
+                   </div>
+                   <div class="views-7">
+                    <img src="image copy.png" class="views7-img"/>
+                   </div>
+                   <div class="views-8">
+                    <img src="image.png" class="views8-img"/>
+                   </div>
+                </div>
+            </section>
+            <footer class="footer">
+               <p class="foot">SHINSEI SUSHI</p>
+               <div class="mprc">
+               <p class="mn">Menu</p>
+               <p class="plshy">Philosophy</p>
+               <p class="resev">Reservations</p>
+               <p class="con">Contact</p>
+               </div>
+               <hr class="hr">
+               <div class="trdmrk">
+               <p class="smpl">Simplicity is our craft</p>
+               <p class="copy">&copy 2026 SHINSEI SUSHI. All rights reserved</p>
+               </div>
+            </footer>
+            
+               
+            
+            
+           
+        </section>
+        
+    
+
+        
+    </div>
+    
+</body>
+</html>
